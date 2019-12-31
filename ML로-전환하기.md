@@ -11,7 +11,9 @@
 
 직선이 모든 데이터를 정확하게 관통하지는 않습니다. 각 데이터들과 직선의 떨어져 있는 정도를 error 또는 loss로 보고 이를 최소화 하는 방향으로 직선을 그어 주면 하나의 선형 모델이 완성됩니다.
 이는 수식으로 표현하면 다음과 같습니다.
+
 ![](https://blogfiles.pstatic.net/MjAxOTEyMzFfMjI2/MDAxNTc3Nzk3Nzk3MjA1.ZiGAHFjR709GLiz-adnfti7A26mkuEV73mo68TQYMJQg.q0jFN_ITAn5KguwvAndviFmobeNbKVS2Lf2KK1-ISqcg.PNG.sangwoo3179/%EC%BA%A1%EC%B2%98.PNG?type=w3)
+
 
 where 
 * Y is predicted label(target value)
