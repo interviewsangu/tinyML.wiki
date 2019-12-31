@@ -22,3 +22,33 @@ where
 * Xj is the descriptive features.
 
 보통 머신러닝에서는 B를 w로 나타기도하며, w0에 대한 fearture value는 편의상 1로 가정합니다.
+
+x는 주어진 데이터들의 하나의 특성 값을 말하며 w는 그 특성 값들에 대한 가중치라고 생각하면 됩니다.
+즉 하나의 인스턴스가 주어지면 여러개의 특성이 존재할 텐데 미리 주어진 가중치들을 곱하여 모두 더하면 그 인스턴스에 대한 예측값 Y가 나옵니다.
+
+**Training and Loss**
+모델을 학습하는 것은 예측하고자 하는 값, 즉 라벨이 존재하는 여러 데이터들로부터 적당한 가중치와 bias를 결정하는 것입니다. 이를 학습이라하며 학습된 모델에 입력을 넣으면 출력인 예측 값이 나오는 것입니다.
+항상 최선의 모델은 존재하지 않으며 최선의 가중치나 편향도 존재하지 않습니다. 다만 주어진 상황에서 가장 잘 들어 맞는 모델을 찾아 학습할 뿐 입니다.
+Supervised Training에서 다양한 예를 검토해보고 loss(or error)를 최소화 하는 모델을 찾아내는 과정을  empirical risk minimization이라고 합니다.
+
+loss는 모델을 통한 예측이 얼마나 잘못되었는지를 나타내는 수치이며 모델의 예측이 완벽한 경우 loss가 없다고 합니다. 
+
+![](https://developers.google.com/machine-learning/crash-course/images/LossSideBySide.png)
+
+위의 그림을 보면 왼쪽 그래프보다 오른쪽 그래프가 예측 모델인 파란선에서 데이터들이 더 가깝에 분포함을 알 수 있습니다. 이는 예측을 훨씬 잘 했다는 것을 나타냅니다.
+이러한 loss(or error)는 사용자의 기호에 맞게 유의미한 손실 함수를 만들 수 있습니다.
+예를 들어 거리를 손실의 수치로 사용한다거나, 거리를 사용하는 경우 제곱이 단위를 변화시켜 해석이 불편하다면 여기에 루트를 씌우거나 각 차원의 직선 거리의 절대 값들을 더하는 식 등 다양한 손실 함수가 존재합니다.
+
+가장 간단하게 사용하는 손실 함수는 L2 loss이며 이는 단순하게 라벨의 값과 예측값의 차이를 제곱한 것입니다. 즉, 2차원 평면 상에서 거리를 나타냅니다.
+
+다른 손실 함수로는 MSE가 존재합니다.
+
+![](https://blogfiles.pstatic.net/MjAxOTEyMzFfMTk4/MDAxNTc3Nzk5MTQ1MTg0.q5RSeBTkuoEnXi3-Z6q14FrtdXwQkufZxDoy3VuFKL0g.0lNS_SwpaaCWQvNenS8bavp1jqDOU3WtKwf6sxG2OoAg.PNG.sangwoo3179/%EC%BA%A1%EC%B2%98.PNG?type=w3)
+
+where
+* (x,y) is an example, x is the set of features and y is the example's label
+* prediction(x) is a function of the weights and bias
+* D is a data set containing many labeled examples
+* N is the number of examples in D
+
+학습 모델과 마찬가지로 최적의 손실 함수(loss function)은 존재하지 않으며 사용자의 편의에 의해 적절한 손실 함수를 결정하면 됩니다.
