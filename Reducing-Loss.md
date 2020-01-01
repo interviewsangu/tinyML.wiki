@@ -18,10 +18,13 @@ Learning rate을 크게 하면 데이터가 크게 점프를 하고 rate을 작�
 
     - NOTE : 실제 학습 상황에서 가장 최적의 learning rate은 존재하지 않습니다. 따라서 효과적으로 gradient descent가 converge할 수 있도록 적절한 크기의 rate을 설정하는게 중요하며 이는 과도하게 커서는 안될 것 입니다.
     - NOTE 2 : 실제 머신러닝 상황에서 단순히 위에 보이는 bowl 모양의 곡선이 존재하는 경우는 거의 없습니다. 대부분 logical minimum이 여러개 존재하며 global minimum을 찾기 위해서는 초기 값을 잘 설정해야 합니다.
-    - NOTE 3 : 전체 데이터 셋을 사용하여 gradient를 계산하는 것은 낭비입니다. 적절한 추출을 통해 경향을 파악하여 적용하는 것이 중요합니다.(ex - Mini-Batch Gradient Descent)
+    - NOTE 3 : 전체 데이터 셋을 사용하여 gradient를 계산하는 것은 낭비입니다. 놀랍게도 소규모 배치 또는 예가 하나 뿐인 배치에서 해당 알고리즘을 수행하는 것이 일반적으로 전체 데이터 셋을 이용하는 것보다 훨씬 효율적이라고 합니다. 수백만개의 데이터에서 기울기 하나를 찾는 것 보다 예시 하나에서 기울기를 찾는 것이 쉬운것은 당연한 것처럼..(ex - Mini-Batch Gradient Descent)
 
-실습 링크 - https://developers.google.com/machine-learning/crash-course/reducing-loss/playground-exercise
+
+**실습 링크** - https://developers.google.com/machine-learning/crash-course/reducing-loss/playground-exercise
 
 ![](https://blogfiles.pstatic.net/MjAyMDAxMDFfMTUy/MDAxNTc3ODU2OTcwNDM0.VveuKRyMmOIkp9vPSfM1A8AjJz3UejKNdXf4Im4tm-8g.akFaZBWDmRtriQeolinXI6kUPIhZvTyEh50REuaAsfgg.PNG.sangwoo3179/%EC%BA%A1%EC%B2%98.PNG)
 
-해당 실습에서는 Learning rate 0.1에서 효과적으로 수렴이 이루어집니다. 학습률이 너무 높은 경우 가중치가 매우 크게 나타남을 확인할 수 있고 이는 계속적인 불안정성을 보여 경계 구분선이 계속적으로 변하는 결과로 나타납니다. 가중치가 매우 낮은 경우 수렴에 걸리는 시간이 매우 길어지기 때문에 속도가 너무 느려서 유용성이 사라집니다.
+해당 실습에서는 Learning rate 0.1에서 효과적으로 수렴이 이루어집니다. 
+학습률이 너무 높은 경우 가중치가 매우 크게 나타남을 확인할 수 있고 이는 계속적인 불안정성을 보여 경계 구분선이 계속적으로 변하는 결과로 나타납니다.
+학습률이 매우 낮은 경우 수렴에 걸리는 시간이 매우 길어지기 때문에 속도가 너무 느려서 유용성이 사라집니다.
