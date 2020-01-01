@@ -24,4 +24,4 @@ Learning rate을 크게 하면 데이터가 크게 점프를 하고 rate을 작�
 
 ![](https://blogfiles.pstatic.net/MjAyMDAxMDFfMTUy/MDAxNTc3ODU2OTcwNDM0.VveuKRyMmOIkp9vPSfM1A8AjJz3UejKNdXf4Im4tm-8g.akFaZBWDmRtriQeolinXI6kUPIhZvTyEh50REuaAsfgg.PNG.sangwoo3179/%EC%BA%A1%EC%B2%98.PNG)
 
-해당 실습에서는 Learning rate 0.1에서 효과적으로 수렴이 이루어집니다. 학습률이 너무 높은 경우 가중치가 매우 크게 나타남을 확인할 수 있고, 가중치가 매우 낮은 경우 수렴에 걸리는 시간이 매우 길어지기 때문에 속도가 너무 느려서 유용성이 사라집니다.
+해당 실습에서는 Learning rate 0.1에서 효과적으로 수렴이 이루어집니다. 학습률이 너무 높은 경우 가중치가 매우 크게 나타남을 확인할 수 있고 이는 계속적인 불안정성을 보여 경계 구분선이 계속적으로 변하는 결과로 나타납니다. 가중치가 매우 낮은 경우 수렴에 걸리는 시간이 매우 길어지기 때문에 속도가 너무 느려서 유용성이 사라집니다.
