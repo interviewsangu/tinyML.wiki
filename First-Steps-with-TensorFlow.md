@@ -23,3 +23,9 @@ TF는 머신러닝 모델을 빌드하기 위한 Computational framework입니�
 
 ## Pandas 알아보기
 https://colab.research.google.com/drive/1ze8tnhN-MWhmCzC7ZXBgLg732cpvWJBJ?hl=ko
+
+## 텐서플로우 Linear Regression
+https://colab.research.google.com/drive/1ENJCys7we50qLEnOkiX1QW7EbYlneu9y?hl=ko
+
+## 합성 특성과 이상점의 효과
+https://colab.research.google.com/drive/1hA3gmb1uWOvxSd3DqiNcfFNR6g8XppGW?hl=ko
