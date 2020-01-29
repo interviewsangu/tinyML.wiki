@@ -29,3 +29,13 @@ python3 tensorflow/lite/micro/tools/make/downloads/AmbiqSuite-Rel2.2.0/tools/apo
 -o main_nonsecure_wire \
 --options 0x1
 You should now have a file called main_nonsecure_wire.bin in the directory where you ran the commands. This is the file we'll be flashing to the device.
+
+![](https://blogfiles.pstatic.net/MjAyMDAxMjlfNzEg/MDAxNTgwMjYzNzY4OTMy.TkCPftkWkUfvdrJiOWehT-9AN83ILxaWRgYROjAXYZ4g._ukEztcdpwektq4zjPK3TTdcOd0zf4qZG4yk91ED7Hgg.PNG.sangwoo3179/Screenshot_from_2020-01-29_10-39-57.png?type=w3)
+
+![](https://blogfiles.pstatic.net/MjAyMDAxMjlfMTk4/MDAxNTgwMjYzNzY5Mjcy.exSjaBUWfNrBA5VXLPeyA9TruAUMgCwOOgrhw3LCuPwg.wWnXEtVA5-cYovR1GhPPJglgHpmBEznT9CVe4QDHwaUg.PNG.sangwoo3179/Screenshot_from_2020-01-29_10-41-02.png?type=w3)
+
+![](https://blogfiles.pstatic.net/MjAyMDAxMjlfMjc2/MDAxNTgwMjYzNzY5OTAw.DaFYVpDJv-_-bBYKAFrlViuct0DLz5TlSVz8V02MWl4g.ZftireIDycn375xgkSGQKFIwfnNZK56z7PjP7zFMZsog.PNG.sangwoo3179/Screenshot_from_2020-01-29_10-41-23.png?type=w3)
+
+![](https://blogfiles.pstatic.net/MjAyMDAxMjlfNjMg/MDAxNTgwMjYzNzcwMjQ4.6Q2fHDhOidN6DQ4X5R4WUsmtP2k_HHWlpUtkFe1lfXAg.0kT_yLLA9Ij39FlZ9SNbkG1TWcmon2RU-Wb1vHJyysog.PNG.sangwoo3179/Screenshot_from_2020-01-29_10-55-37.png?type=w3)
+
+![](https://blogfiles.pstatic.net/MjAyMDAxMjlfNjcg/MDAxNTgwMjYzNzcwNTg0.hGKWPZ1yTxhE7h_VLmZ4LAk6_fYm8DigQ9Ln9mVZJk8g.124JmjlSs_CxRUfGsOWC_NxIWCna-NNugjx18IAhgAUg.PNG.sangwoo3179/Screenshot_from_2020-01-29_11-04-10.png?type=w3)
